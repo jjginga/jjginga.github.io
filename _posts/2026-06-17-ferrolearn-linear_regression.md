@@ -3,7 +3,7 @@ layout: post
 title: "ferrolearn #1 — linear regression"
 date: 2026-06-17
 description: implementing linear regression from scratch in rust and wasm — gradient descent, regularization, k-fold cross-validation, and what the abalone dataset teaches us about the limits of linear models.
-tags: [ferrolearn, rust, wasm, machine-learning, linear-regression]
+tags: [ferrolearn, algorithms, rust, wasm, machine-learning, linear-regression]
 thumbnail: assets/img/ferrolearn-lr-predicted_vs_actual.png
 ---
 

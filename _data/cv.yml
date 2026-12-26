@@ -25,7 +25,7 @@
   type: time_table
   contents:
     - title: Java Software Engineer
-      institution: BNP Paribas Securities Services (Outsourcing - HN Services)
+      institution: Banking sector
       year: 2026 - Present
       description:
         - Develop and maintain back-end features for banking systems using Java (17 and 8), Spring and Spring Boot 3, and JEE, applying design patterns such as MVC, Decorator and Facade.
@@ -64,7 +64,7 @@
          contents:
            - Distributed Systems | Informix 4GL | SQL | GitLab | Jira | Linux | Data Modeling | Requirements Gathering | Functional Analysis
     - title: Software Developer & Configuration Manager
-      institution: BNP Paribas Security Services
+      institution: Banking sector
       year: 2021 - 2024 
       description:
         - Developed and enhanced a high-volume data processing application using Java, OOP principles, and SQL.

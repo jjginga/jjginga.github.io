@@ -1,21 +1,11 @@
-{% assign repo_url = include.repository | split: '/' %}
-{% if site.data.repositories.github_users contains repo_url.first %}
-  {% assign show_owner = false %}
-{% else %}
-  {% assign show_owner = true %}
-{% endif %}
-
-<div class="repo p-2 text-center">
-  <a href="https://github.com/{{ include.repository }}">
-    <img
-      class="repo-img-light w-100"
-      alt="{{ include.repository }}"
-      src="https://github-readme-stats.vercel.app/api/pin/?username={{ repo_url[0] }}&repo={{ repo_url[1] }}&theme={{ site.repo_theme_light }}&show_owner={{ show_owner }}"
-    >
-    <img
-      class="repo-img-dark w-100"
-      alt="{{ include.repository }}"
-      src="https://github-readme-stats.vercel.app/api/pin/?username={{ repo_url[0] }}&repo={{ repo_url[1] }}&theme={{ site.repo_theme_dark }}&show_owner={{ show_owner }}"
-    >
+<div class="repo p-2 align-self-stretch">
+  <a class="d-block h-100" href="https://github.com/{{ include.repository.name }}">
+    <div class="card hoverable h-100">
+      <div class="card-body">
+        <h3 class="card-title">{{ include.repository.name | split: '/' | last }}</h3>
+        <p class="card-text">{{ include.repository.description }}</p>
+        <p class="card-text"><small>{{ include.repository.language }}</small></p>
+      </div>
+    </div>
   </a>
 </div>

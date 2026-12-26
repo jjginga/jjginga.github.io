@@ -2,7 +2,7 @@
 layout: distill
 title: the future of development - ai
 description: a reflection on how ai tools like OpenAI's o3 are reshaping the role of developers, amplifying their capabilities rather than replacing them.
-tags: AI, software development, OpenAI, productivity, innovation, o3, software engineering, developer, development
+tags: [ai, openai, software-development, software-engineering, productivity, innovation]
 giscus_comments: true
 date: 2024-12-26
 featured: false

@@ -2,7 +2,7 @@
 layout: distill
 title: challenge - binary multiple of 3
 description: the challenge was to create a regular expression capable of recognizing multiples of 3. 
-tags: regex dfa binary codewars
+tags: algorithms regex dfa binary codewars
 categories: regex codewars
 giscus_comments: true
 date: 2024-02-28

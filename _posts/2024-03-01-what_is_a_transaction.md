@@ -2,7 +2,7 @@
 layout: distill
 title: what is a transaction
 description: a short explication of what is a transaction in the context of database management systems
-tags: dbms sql transaction 
+tags: transactions dbms sql
 giscus_comments: true
 date: 2024-03-01
 featured: false

@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: a marathon is a 12.2 km race with a 30 km warmup. 
+subtitle: "<em>a marathon is a 12.2 km race with a 30 km warmup.</em>"
 
 profile:
   align: right
@@ -19,6 +19,4 @@ selected_papers: false # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
 ---
 
-I'm a resilient software developer, excelling in solving challenges and delivering innovative solutions. My approach mirrors a marathon, emphasizing persistence, strategic planning, and long-term goals. I exceed expectations in fast-paced environments, with a commitment to learning and exploring new technologies. My adaptability and willingness to relocate make me a versatile asset to any team.
-
-
+I am a software engineer striving to learn new things. I build back-end systems in Java and Spring for the banking sector in Lisbon. I use AI coding agents, and I answer for what they write. Before 2020 I worked as a chemical engineer. I am interested in AI, agents, algorithms, benchmarking, making things run faster, locking and transactions. I am currently working on my master's thesis at Universitat Rovira i Virgili, about shared memory for cooperating AI agents.

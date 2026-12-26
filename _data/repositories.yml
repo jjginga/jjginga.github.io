@@ -2,5 +2,9 @@ github_users:
   - jjginga
 
 github_repos:
-  - jjginga/codewars
-  - jjginga/neetcode
+  - name: jjginga/ferrolearn
+    description: Some ML algorithms implemented from scratch in Rust + WebAssembly.
+    language: Rust
+  - name: jjginga/foot-on-track
+    description: An application to monitor running activities in real time, with performance analytics using machine learning.
+    language: Java, Spring Boot

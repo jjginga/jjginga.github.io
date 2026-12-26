@@ -2,7 +2,7 @@
 layout: distill
 title: land permutation puzzle
 description: tackling the land permutation puzzle - a quest for minimized borders
-tags: algorithms java programming artificialintelligence problemsolving optimization
+tags: algorithms ai java programming problemsolving optimization
 giscus_comments: true
 date: 2024-03-23
 featured: false

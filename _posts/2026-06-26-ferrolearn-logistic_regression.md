@@ -3,7 +3,7 @@ layout: post
 title: "ferrolearn #2 — logistic regression"
 date: 2026-06-26
 description: implementing logistic regression from scratch in rust and wasm — sigmoid, binary cross-entropy, k-fold cross-validation, and what the abalone dataset teaches us about the limits of linear classifiers.
-tags: [ferrolearn, rust, wasm, machine-learning, logistic-regression]
+tags: [ferrolearn, algorithms, rust, wasm, machine-learning, logistic-regression]
 thumbnail: assets/img/ferrolearn-logreg-prob_dist.png
 ---
 

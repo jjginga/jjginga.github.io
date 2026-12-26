@@ -2,7 +2,7 @@
 layout: distill
 title: anomie in the workplace - understanding the modern drift
 description: how 'anomie' explains modern workplace phenomena like quiet quitting and boreout, driven by fluid identities and outdated organizational structures
-tags: anomie, quiet quitting, boreout, liquid identities, AI, recruitment, organizational design
+tags: [anomie, quiet-quitting, boreout, liquid-identities, ai, recruitment, organizational-design]
 giscus_comments: true
 date: 2025-06-10
 featured: false

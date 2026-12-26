@@ -3,7 +3,7 @@ layout: post
 title: "ferrolearn #3 — k-nearest neighbors"
 date: 2026-07-09
 description: implementing k-nearest neighbors from scratch in rust and wasm — euclidean distance, majority voting, choosing k by cross-validation, and what the abalone dataset teaches us about lazy, instance-based learning.
-tags: [ferrolearn, rust, wasm, machine-learning, knn]
+tags: [ferrolearn, algorithms, rust, wasm, machine-learning, knn]
 thumbnail: assets/img/ferrolearn-knn-confusion.png
 ---
 

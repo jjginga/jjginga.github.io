@@ -215,6 +215,18 @@ ul.task-list input[type="checkbox"] {
   margin-right: 1rem;
 }
 
+// The text keeps to its own column and does not run under the photo
+.profile-text {
+  clear: both;
+}
+
+@media (min-width: 576px) {
+  .profile-text {
+    clear: none;
+    overflow: hidden;
+  }
+}
+
 @media (min-width: 576px) {
   .profile {
     width: 30%;
@@ -512,6 +524,12 @@ footer.sticky-bottom {
   h1 {
     color: var(--global-theme-color);
     font-size: 5rem;
+  }
+}
+
+@media (max-width: 576px) {
+  .header-bar h1 {
+    font-size: 3.5rem;
   }
 }
 

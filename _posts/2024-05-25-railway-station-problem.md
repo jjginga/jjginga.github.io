@@ -2,7 +2,7 @@
 layout: distill
 title: railway station puzzle
 description: tackling the railway station puzzle - a quest for minimized cost
-tags: algorithms java programming artificialintelligence problemsolving optimization
+tags: algorithms ai java programming problemsolving optimization
 giscus_comments: true
 date: 2024-05-25
 featured: false

@@ -3,7 +3,7 @@ layout: post
 title: "ferrolearn — ml algorithms from scratch in rust + wasm"
 date: 2026-06-13
 description: a series reimplementing classic ml algorithms in rust, compiled to wasm, with interactive browser demos
-tags: [rust, wasm, machine-learning, ferrolearn]
+tags: [algorithms, rust, wasm, machine-learning, ferrolearn]
 ---
 
 i'm currently doing the [master's degree in computational engineering and mathematics at urv](https://www.urv.cat/en/studies/master/courses/computational-engineering-mathematics/), and one of the subjects is **artificial intelligence**. we cover the usual suspects — linear regression, decision trees, SVMs, neural networks — and every time we finish a topic i find myself wanting to go deeper and understand a little bit more.
