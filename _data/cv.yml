@@ -3,150 +3,148 @@
   contents:
     - name: Name
       value: Joel José Ginga
-    - name: Label
-      value: Software Engineer
+    - name: Title
+      value: Java Software Engineer
     - name: Email
       value: jjginga@gmail.com
-    # - name: Phone
-    #  value: +351914797701
     - name: Website
-      value: <a href ="https://jjginga.com" target="_blank">https://jjginga.com</a>
-    - name: linkedin
-      value: <a href="https://www.linkedin.com/in/jjginga/" target="_blank">https://www.linkedin.com/in/jjginga</a>
+      value: <a href="https://jjginga.com" target="_blank">jjginga.com</a>
+    - name: LinkedIn
+      value: <a href="https://www.linkedin.com/in/jjginga/" target="_blank">linkedin.com/in/jjginga</a>
+    - name: GitHub
+      value: <a href="https://github.com/jjginga" target="_blank">github.com/jjginga</a>
     - name: Location
-      value: Lisbon, PT
+      value: Lisbon, Portugal
     - name: Summary
-      value: Resilient software engineer passionate about solving challenges and delivering innovative solutions. I combine persistence, strategic thinking, and long-term focus, much like running a marathon, to exceed expectations in fast-paced environments. Committed to continuous learning, adaptable to new technologies, and open to relocation, I bring versatility and value to any team.
-
-
-
+      value: Software engineer with six years of experience, five of them in Java, in banking, public security and industry. The work has included new features and the optimization of Java code and stored procedures. Completing a master's in Computational Engineering and Mathematics, with a thesis about shared memory for cooperating AI agents. Before 2020, worked in the chemical industry for more than ten years.
 
 - title: Professional Experience
   type: time_table
   contents:
     - title: Java Software Engineer
-      institution: Banking sector
+      institution: Banking sector (Lisbon, Hybrid)
       year: 2026 - Present
       description:
-        - Develop and maintain back-end features for banking systems using Java (17 and 8), Spring and Spring Boot 3, and JEE, applying design patterns such as MVC, Decorator and Facade.
-        - Perform technical analysis of new features raised during Sprint Planning, in a fully Agile environment (Daily, Planning, Iteration Review, Retrospective).
-        - Contribute to code quality through code reviews, pair programming and cross-testing of features developed by other team members.
-        - Support alignment between the Scrum Master and the development team, and collaborate with other teams on shared development efforts.
-        - title: Technologies/Skills
+        - Develop new features for an invoicing application that is integrated with an external e-invoicing platform through SOAP web services
+        - Work both in its newer parts (Java 17) and in its older front end (Java 8), from technical analysis and design to implementation
+        - Review code and test colleagues' features
+        - Work as a consultant, on the same application as in 2021–2024
+        - title: Technologies
           contents:
-          - Java 17/8 | Spring | Spring Boot 3 | JEE | SQL
-          - Apache Tomcat 8 | GitLab | IntelliJ | Eclipse
-          - Agile/Scrum | Design Patterns | Code Review | Pair Programming
-    - title: Java Software Developer
-      institution: Xplain Iberica (Madrid, Hybrid)
+            - Java 17 and 8, Java EE, Spring Boot 3, Struts, SQL, Liberty, GitLab
+    - title: Java Software Engineer
+      institution: <a href="https://www.xplain.ch/" target="_blank">Xplain Iberica S.L.</a> (Madrid, Hybrid)
       year: 2025 - 2026
       description:
-        - Developed secure, high-performance back-end services and SOAP web services for Government & Public Security solutions (Justice, Police, Migration).
-        - Built stable Odoo ERP integrations to synchronize complex business data between the core case management system and external resource modules.
-        - Engineered advanced, type-safe search capabilities using QueryDSL and Jakarta Persistence (JPA), enabling dynamic filtering across complex relational datasets.
-        - Managed database schema evolution and version control with Flyway and Microsoft SQL Server, ensuring consistent deployments across environments.
-        - title: Technologies/Skills
+        - Developed back-end services and SOAP web services in Java 17 for a case management system (justice, police and migration)
+        - Built type-safe dynamic search over relational data with QueryDSL and JPA
+        - Integrated the system with the Odoo ERP to synchronize business data
+        - Managed database schema changes with Flyway on SQL Server
+        - title: Technologies
           contents:
-          - Java 17 | Spring Framework 6 | QueryDSL 6 | Hibernate 6 | JPA
-          - Microsoft SQL Server | Flyway | Odoo | SOAP | JUnit 4
-          - IntelliJ IDEA | SVN
+            - Java 17, Spring Framework 6, Hibernate 6, QueryDSL 6, SQL Server, Flyway, Odoo, SOAP, JUnit 4, SVN
     - title: IT Specialist
-      institution: The Navigator Company
+      institution: <a href="https://thenavigatorcompany.com/en/" target="_blank">The Navigator Company</a> (Lisbon, Hybrid)
       year: 2024 - 2025
       description:
-       - Lead project development from conception to implementation to meet business needs.
-       - Analyze requirements and translate stakeholder expectations into technical solutions.
-       - Model processes, create functional documentation, and mediate between business and technical teams.
-       - Optimize processes through automation while providing system maintenance and support.
-       - Manage functional testing to ensure quality and develop user training materials.
-       - Oversee multiple projects, adjusting timelines and priorities to deliver impactful results.
-       - title: Technologies/Skills
-         contents:
-           - Distributed Systems | Informix 4GL | SQL | GitLab | Jira | Linux | Data Modeling | Requirements Gathering | Functional Analysis
-    - title: Software Developer & Configuration Manager
-      institution: Banking sector
-      year: 2021 - 2024 
-      description:
-        - Developed and enhanced a high-volume data processing application using Java, OOP principles, and SQL.
-        - Managed the full configuration lifecycle, implementing Git strategies and deploying software packages using GitLab and Jenkins.
-        - Led cross-functional collaboration between development, operations, and quality teams in a 20-person Agile environment.
-        - Drove continuous improvement by optimizing database performance, ensuring system stability, and automating configuration management.
-        - title: Technologies/Skills
+        - Developed and maintained back-end services in Informix 4GL and SQL for a distributed enterprise system, at a pulp and paper producer
+        - Took projects from requirements analysis to implementation, with business teams and suppliers
+        - Analyzed and automated business processes
+        - Wrote functional documentation, managed functional testing and prepared user training materials
+        - title: Technologies
           contents:
-          - Java | t-sql | sql | linux | Shell Script
-          - Agile/Scrum | Jira | Confluence
-          - Jenkins | GitLab | Maven | Tomcat
-          - git | GitLab | Jenkins | Linux | Agile | Repository Management
+            - Informix 4GL, SQL, Shell Script, Python, REST, Linux, GitLab, Jira
+    - title: Java Developer and Configuration Manager
+      institution: Banking sector
+      year: 2021 - 2024
+      description:
+        - As a consultant, developed features for an invoicing application in Java and Struts
+        - Optimized its Java code, stored procedures and data integration, for example by replacing row-by-row processing with batches
+        - From June 2022, also implemented the Git strategy for a team of twenty, managed the repositories and coordinated releases with GitLab and Jenkins
+        - "Result: fewer regressions, more stable builds and faster releases"
+        - title: Technologies
+          contents:
+            - Java 8, Struts, Sybase (T-SQL), JSP, WebSphere, JasperReports, Maven, Shell Script, GitLab, Jenkins, SonarQube
     - title: Junior Java Developer
-      institution: CTT - Portuguese Post Office
+      institution: <a href="https://www.ctt.pt/" target="_blank">CTT – Portuguese Post Office</a>
       year: 2020 - 2021
       description:
-        - Developed and maintained software solutions as part of a 10‑member development team following a waterfall methodology.
-        - Applied OOP principles to enhance code modularity and maintainability.
-        - Integrated SQL databases and implemented secure data handling techniques.
-        - title: Technologies/Skills
+        - Via <a href="https://codeforall.com/" target="_blank">Code for All_</a>, developed and maintained Java software in a waterfall team of ten
+        - title: Technologies
           contents:
-          - Java | SQL | Spring Framework | JBoss | Tomcat | JUnit | Apache Struts
-          - Web Development | HTML | JavaScript
-          - git | JMesa | XML.
-    - title: Chemical Engineer
-      institution: Euro-Yser - Chemical Products
-      year: 2009 - 2019
-      description:
-        - Progressed through various roles, contributing to process engineering, quality assurance, and production team leadership.
-        - Production Team Lead - 2018 - Led team to exceed production targets through strategic planning and resource allocation, fostering an environment where all members excel and thrive.
-        - Quality Assurance Manager - 2013 - Elevated quality standards, leading initiatives that fostered a deep sense of pride and ownership among team members. Developed and enforced rigorous quality protocols that consistently exceeded company expectations.Elevated quality standards, fostering pride and ownership among team members. Developed and enforced rigorous quality protocols that exceeded company expectations.
-        - Process Engineer - 2010 -  Mastered operational control, significantly enhancing process efficiency and reliability. Implemented innovative solutions to streamline workflows and minimize waste.Mastered operational control, enhancing efficiency and reliability. Implemented innovative solutions to streamline workflows.
-        - Trainee - 2009
+            - Java 8 and 11, Struts, Spring, JavaScript, SQL Server, Oracle, JUnit, Mockito, Azure DevOps, GitLab, SVN
+    - title: Process Engineer, then Quality Control Manager and Production Team Lead
+      institution: <a href="https://www.linkedin.com/company/euro-yser-produtos-qu-micos-s.a./" target="_blank">Euro-Yser – Chemical Products</a>
+      year: 2010 - 2020
 
 - title: Education
   type: time_table
   contents:
-    - title: <a href="https://www.urv.cat/en/studies/master/courses/computational-engineering-mathematics/" target="_blank">Computational Engineering and Mathematics (MSc)</a>
+    - title: <a href="https://www.urv.cat/en/studies/master/courses/computational-engineering-mathematics/" target="_blank">Master's in Computational Engineering and Mathematics</a>
       institution: Universitat Rovira i Virgili
       year: 2025 - Present
       description:
-        - ects - 60
-        - Applying advanced computing techniques to complex engineering and scientific problems, bridging software engineering and computational science.
-        - "Completed coursework: Numerical Methods in Engineering (9.1), Simulation (9.0), High-Performance Computing (9.1), Artificial Intelligence (8.8), Chaotic Dynamical Systems (8.4)"
-    - title: <a href="https://guiadoscursos.uab.pt/cursos/licenciatura-em-engenharia-informatica/?lang=en" target="_blank">Informatics Engineering</a>
-      institution: Universidade Aberta 
+        - 60 ECTS
+        - "Thesis in progress: shared memory for cooperating AI agents"
+        - "Completed courses, graded out of 10: High-Performance Computing (9.1), Numerical Methods in Engineering (9.1), Simulation (9.0), Artificial Intelligence (8.8) and Chaotic Dynamical Systems (8.4)"
+        - "This year: Graph Theory and its Applications, and Modelling through Differential Equations"
+    - title: <a href="https://guiadoscursos.uab.pt/cursos/licenciatura-em-engenharia-informatica/?lang=en" target="_blank">Bachelor's in Informatics Engineering</a>
+      institution: Universidade Aberta
       year: 2021 - 2024
       description:
-        - ects - 180
-        - final classification - 17 (Portuguese System), equivalent to ECTS grade A
-    - title: <a href="https://www.ua.pt/" target="_blank">Chemical Engineering</a>
+        - 180 ECTS
+        - "Grade: 17/20 (ECTS A)"
+    - title: <a href="https://www.ua.pt/pt/curso/479" target="_blank">Licenciatura in Chemical Engineering</a>
       institution: Universidade de Aveiro
-      year: 1999 - 2007
+      year: 2008
       description:
-        - ects - 300
-        - final classification - 14 (Portuguese System)
+        - Five-year degree, 297 ECTS
+        - "Grade: 14/20"
+    - title: <a href="https://codeforall.com/cursos/bootcamp" target="_blank">Full-Stack Programming Bootcamp</a>
+      institution: "&lt;Academia de Código_&gt;"
+      year: 2020
+      description:
+        - 14 weeks
 
-- title: Professional Tools and Technologies
-  type: list
+- title: Certifications
+  type: time_table
   contents:
-    - Java | SQL | Shell Script
-    - git | STRUTS | Linux | Agile | JIRA | Confluence
+    - title: <a href="https://aws.amazon.com/verification" target="_blank">AWS Certified Cloud Practitioner</a>
+      institution: Amazon Web Services
+      year: 2025
+      description:
+        - Valid until August 2028
+        - "Validation number: e9b535696ad545a7aa5827b4a6002604"
 
-- title: Academic Tools and Technologies
-  type: list
+- title: Skills
+  type: map
   contents:
-    - C/C++ | rust | Go | Python | Javascript | OCaml | Prolog
-    - Spring | Docker
+    - name: Programming languages
+      value: Java, SQL, Shell Script, JavaScript, Python, Informix 4GL
+    - name: Outside work
+      value: Rust, C/C++, Go
+    - name: Frameworks and technologies
+      value: Java EE, Spring Boot, Struts, JPA, Hibernate, QueryDSL, Flyway
+    - name: Databases
+      value: SQL Server, Sybase, Oracle
+    - name: Tools and platforms
+      value: Git, GitLab, SVN, Jenkins, Maven, SonarQube, Liberty, WebSphere, Linux, Jira, Confluence
+    - name: Other skills
+      value: Agile (Scrum), requirements analysis, business process modeling, configuration management, quality control
 
 - title: Languages
   type: map
   contents:
-    - name: Portuguese 
-      value: Native speaker
+    - name: Portuguese
+      value: Native
     - name: English
-      value: Fluent
-    - name: Spanish 
       value: Advanced
-    - name: German 
+    - name: Spanish
+      value: Advanced
+    - name: German
       value: Beginner
 
-- title: Personal Interests
+- title: Interests
   type: list
   contents:
-    - Running, Reading, Politics, Equality, Society, Poetry, History
+    - AI, agents, algorithms, benchmarking, making things run faster, locking and transactions
